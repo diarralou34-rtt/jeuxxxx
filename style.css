@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #a0e7e5;
+}
+
+#game-area {
+    width: 600px;
+    height: 400px;
+    margin: 20px auto;
+    background-color: #fff;
+    border: 2px solid #000;
+    position: relative;
+    overflow: hidden;
+}
+
+.bubble {
+    width: 40px;
+    height: 40px;
+    background-color: #ff6f61;
+    border-radius: 50%;
+    position: absolute;
+    cursor: pointer;
+}
